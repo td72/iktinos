@@ -15,7 +15,7 @@ jobs:
         with:
           components: clippy, rustfmt
 
-      - uses: j178/prek-action@v3.1.0
+      - uses: j178/prek-action@v3.1.1
 
   test:
     strategy:
@@ -50,7 +50,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
 
       # Node, as mise.toml says.
-      - uses: jdx/mise-action@v5.2.9
+      - uses: jdx/mise-action@v5.3.0
 
       - uses: actions-rust-lang/setup-rust-toolchain@v2.0.1
 
