@@ -11,11 +11,11 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: actions-rust-lang/setup-rust-toolchain@v2.0.1
+      - uses: actions-rust-lang/setup-rust-toolchain@v2.0.2
         with:
           components: clippy, rustfmt
 
-      - uses: j178/prek-action@v3.1.0
+      - uses: j178/prek-action@v3.1.2
 
   test:
     strategy:
@@ -29,7 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: actions-rust-lang/setup-rust-toolchain@v2.0.1
+      - uses: actions-rust-lang/setup-rust-toolchain@v2.0.2
         with:
           target: ${{ matrix.target }}
 
@@ -50,9 +50,9 @@ jobs:
       - uses: actions/checkout@v7.0.1
 
       # Node, as mise.toml says.
-      - uses: jdx/mise-action@v5.2.9
+      - uses: jdx/mise-action@v5.6.2
 
-      - uses: actions-rust-lang/setup-rust-toolchain@v2.0.1
+      - uses: actions-rust-lang/setup-rust-toolchain@v2.0.2
 
       - name: Format, lint and type-check the page
         run: mise run web:check

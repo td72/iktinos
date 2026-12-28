@@ -43,7 +43,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
 
-      - uses: jdx/mise-action@v5.2.9
+      - uses: jdx/mise-action@v5.6.2
 
       - name: Build the page
         run: mise run web:build
@@ -87,7 +87,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
 
-      - uses: actions-rust-lang/setup-rust-toolchain@v2.0.1
+      - uses: actions-rust-lang/setup-rust-toolchain@v2.0.2
 
       - name: Read the crate and version from the branch name
         id: target
